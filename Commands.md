@@ -15,7 +15,7 @@ For this article lets assume the prefix is `.` (mileage may vary).
 ## Music Commands
 - `.play <song url/title>`: Joins your voice channel and starts playing OR adds to queue
 - `.join`: joins your voice channel
-- `.leave': leaves the voice channel
+- `.leave`: leaves the voice channel
 - `.stop`: stops playing and clears the queue
 - `.pause`: pauses the music
 - `.resume`: unpauses the music
