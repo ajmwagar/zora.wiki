@@ -7,8 +7,8 @@ Zora bot was created with the idea that everyone can have a fully functional, cu
 ## File Map:
 ***
 / -> (root directory)
-* **config.json** - (token, youtubekey and server specific configurations)
-* **index..js** - (not to be confused with src/index.js, index.js is the file you should start the Bot with)
+* **config.json** - (token, youtubekey and other essential configurations)
+* **index.js** - (not to be confused with src/index.js, index.js is the file you should start the Bot with, also contains express server for dashboard API)
 ***
 /src -> (this is where all of the main bot files go)
 * **index.js** - (main bot initialization, discord.js as well as initialization of all the other files)
@@ -23,6 +23,8 @@ Zora bot was created with the idea that everyone can have a fully functional, cu
 * **overflow.js** - (stack overflow searching)
 * **crypto.js** - (currency converter commands)
 * **automod.js** - (automoderator censoring commands)
+* **wolfram.js** - (wolfram alpha search)
+* **mainloops.js** - (broken code as of 10/3/18)
 ***
 /images -> (anything that's an image or vector)
 ***
