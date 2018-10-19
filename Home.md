@@ -4,6 +4,10 @@
 
 Zora bot was created with the idea that everyone can have a fully functional, custom, open source Discord Bot. We value that no one should have to piece together bits of code or host different Bots specific to each task. But we also value Open Source code and the idea that anyone can make ZoraBOT better as well as keeping it easy for people to host their own version of it. We like to keep commands grouped in different JS files to make it easy for someone to remove a part of the Bot if they so choose. The most important part of ZoraBOT is that everything that needs to be is server/user specific. This way, even if you aren't hosting ZoraBOT on your own, people with little to no technical knowledge can customize the Bot to their needs.
 
+## Contributing
+
+Please look at the current issues posted on this repository. If you are unable to solve any of these problems, new features are going to be accepted as long as they don't involve large changes to the code. Example, adding a command that tells you the time in UTC.
+
 ## File Map:
 ***
 / -> (root directory)
