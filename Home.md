@@ -6,7 +6,7 @@ Zora bot was created with the idea that everyone can have a fully functional, cu
 
 ## Contributing
 
-Please look at the current issues posted on this repository. If you are unable to solve any of these problems, new features are going to be accepted as long as they don't involve large changes to the code. Example, adding a command that tells you the time in UTC.
+Please look at the [current issues](https://github.com/ajmwagar/zora/issues) posted on this repository. If you are unable to solve any of these problems, new features are going to be accepted as long as they don't involve large changes to the code. Example, adding a command that tells you the time in UTC.
 
 ## File Map:
 ***
